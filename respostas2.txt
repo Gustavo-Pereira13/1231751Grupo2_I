@@ -1,1 +1,3 @@
 O readme é uma parte do github onde é possivel colocar a informação sobre o projeto
+
+Stashing é quando durante o merge de um ficheiro se coloca só a informação de um dos ficheiros sen dar comit
