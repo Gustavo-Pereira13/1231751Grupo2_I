@@ -4,3 +4,5 @@ Resposta: "Duas das desvantagens dos Sistemas de controlode Versões Centralizad
   2 - Todo o histórico será perdido se o armazenamento de dados tiver problema(s)"
 
 H. O comando é git remove
+
+J. O que o comando "git clean -f -d" faz é limpar a lista de comit
