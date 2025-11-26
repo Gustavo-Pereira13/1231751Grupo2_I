@@ -1,0 +1,4 @@
+Pergunta: "Diga 2 desvantagens dos Sistemas de controlo de Versões Centralizados e descreva-as"
+Resposta: "Duas das desvantagens dos Sistemas de controlode Versões Centralizados são:
+  1 - Se houver falta de energia ou erro no servidor central não se pode trabalhar até o mesmo voltar a ficar ativo.
+  2 - Todo o histórico será perdido se o armazenamento de dados tiver problema(s)"
